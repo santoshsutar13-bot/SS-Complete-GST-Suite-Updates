@@ -4,9 +4,9 @@
   "release_date": "2026-12-19",
   "installer_file": "SS_Complete_GST_Suite_Setup.exe",
   "download_url": "https://github.com/santoshsutar13-bot/SS-Complete-GST-Suite-Updates/releases/download/v1.0.0/SS_Complete_GST_Suite_Setup.exe",
-  "installer_sha256": "4f6adfbd726c7255170234219ea6315a2f948cef7fad777ad92107e7d3ea6e95",
+  "installer_sha256": "9b596da5439e789b3559535e29a9bee2801bbe6fbe52540183d034bfc8c795e9",
   "portable_zip": "SS_Complete_GST_Suite_v1.0.0_Portable.zip",
-  "portable_sha256": "4c0f717ab3d0ef2a88ec07ff54a01dfe3d87b8e744f3cb400f28218d77d89b12",
+  "portable_sha256": "1fa20f7cc56e7b4378cc56f0edf72ff4cae7b53bbc04db6cd7acf7f2b208fa3d",
   "changelog": [
     "\u2728 Initial Production Release v1.0.0 \u2014 SS Complete GST Suite (SS TECH SOLUTIONS)",
     "\u26a1 Optimized app startup, caching & lazy tab loading for instant launch (~1 sec)",
