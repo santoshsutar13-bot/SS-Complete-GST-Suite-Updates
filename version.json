@@ -1,0 +1,22 @@
+{
+  "app_name": "SS Complete GST Suite",
+  "latest_version": "1.0.0",
+  "release_date": "2026-12-19",
+  "installer_file": "SS_Complete_GST_Suite_Setup.exe",
+  "download_url": "https://github.com/santoshsutar13-bot/SS-Complete-GST-Suite-Updates/releases/download/v1.0.0/SS_Complete_GST_Suite_Setup.exe",
+  "installer_sha256": "4f6adfbd726c7255170234219ea6315a2f948cef7fad777ad92107e7d3ea6e95",
+  "portable_zip": "SS_Complete_GST_Suite_v1.0.0_Portable.zip",
+  "portable_sha256": "4c0f717ab3d0ef2a88ec07ff54a01dfe3d87b8e744f3cb400f28218d77d89b12",
+  "changelog": [
+    "\u2728 Initial Production Release v1.0.0 \u2014 SS Complete GST Suite (SS TECH SOLUTIONS)",
+    "\u26a1 Optimized app startup, caching & lazy tab loading for instant launch (~1 sec)",
+    "\ud83d\udd10 Cython (.pyd) native protection for all core & UI modules + Ed25519 machine-locked licensing",
+    "\ud83d\udce5 Bulk Return Downloader (GSTR-1, GSTR-2A, GSTR-2B, GSTR-3B & IMS) with client-isolated JSON downloads",
+    "\u26a1 2A + 2B Hybrid Unifier with dynamic post-GST discount intelligence & verified GST master mapping",
+    "\ud83d\udcca 3-Way Reconciliation (Tally Books vs GSTR-2B vs GSTR-2A) & CA-grade branded Excel MIS reports",
+    "\ud83d\udce4 Return Filing Assistant (GSTR-1 prep, GSTR-3B Rule 88A optimal offset & safe OTP/EVC handoff)",
+    "\ud83d\udcdd New GST Registration (REG-01) assistant & built-in PDF/JPEG Document Size Optimizer",
+    "\ud83d\udd0d Fast Taxpayer Master Search with anti-stale DOM verification & Excel export",
+    "\ud83d\udd04 Built-in SHA-256 verified Auto-Updater & automated GitHub Releases delivery"
+  ]
+}
